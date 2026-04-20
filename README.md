@@ -1,1 +1,1 @@
-# SharedFiles
+# Shared configs and other files
